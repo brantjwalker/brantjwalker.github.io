@@ -20,7 +20,7 @@ Working Papers
 
 **[Deep Learning Projects New and Proposed Clean Water Act Regulation](https://brantjwalker.github.io/files/Papers/Clean_Water_Act_Deep_Learning_Main_Text_and_SM.pdf).**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Simon Greenhill](https://simondgreenhill.github.io/), Brant J. Walker, and [Joseph S. Shapiro](https://www.joseph-s-shapiro.com/) <br>
-&nbsp;&nbsp;&nbsp;&nbsp;***Submitted***
+&nbsp;&nbsp;&nbsp;&nbsp;***Nature Communications***, revise & resubmit.
 
 
 Publications
