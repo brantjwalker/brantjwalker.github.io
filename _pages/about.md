@@ -9,8 +9,6 @@ redirect_from:
 
 I am a Ph.D. Student and NSF Graduate Research Fellow at Yale University's School of the Environment. I am interested in environmental and natural resource economics, trade, and industrial organization.
 
-**I am visiting Harvard University during the Fall 2026 semester. If you are in the Cambridge/Boston area, please reach out!**
-
 While thinking about research ideas, I enjoy ice hockey, biking, hiking, chess, and generally breathing fresh air.
 
 [Download my CV (pdf)](https://brantjwalker.github.io/files/CV.pdf)
